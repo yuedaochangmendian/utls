@@ -16,7 +16,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/metacubex/utls/internal/mlkem"
+	"github.com/metacubex/utls/mlkem"
 	"github.com/metacubex/utls/internal/ratelimit"
 
 	"golang.org/x/crypto/curve25519"
