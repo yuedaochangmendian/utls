@@ -31,9 +31,9 @@ import (
 
 	"golang.org/x/crypto/cryptobyte"
 
-	"github.com/metacubex/utls/internal/boring"
-	"github.com/metacubex/utls/internal/fips140tls"
-	"github.com/metacubex/utls/internal/testenv"
+	"github.com/yuedaochangmendian/utls/internal/boring"
+	"github.com/yuedaochangmendian/utls/internal/fips140tls"
+	"github.com/yuedaochangmendian/utls/internal/testenv"
 )
 
 var rsaCertPEM = `-----BEGIN CERTIFICATE-----

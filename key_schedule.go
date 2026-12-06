@@ -11,8 +11,8 @@ import (
 	"hash"
 	"io"
 
-	"github.com/metacubex/utls/internal/tls13"
-	"github.com/metacubex/utls/mlkem"
+	"github.com/yuedaochangmendian/utls/internal/tls13"
+	"github.com/yuedaochangmendian/utls/mlkem"
 )
 
 // This file contains the functions necessary to compute the TLS 1.3 key

@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/metacubex/utls/dicttls"
+	"github.com/yuedaochangmendian/utls/dicttls"
 )
 
 var ErrUnknownExtension = errors.New("extension name is unknown to the dictionary")

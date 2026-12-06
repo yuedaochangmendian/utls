@@ -22,9 +22,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/metacubex/utls/hpke"
-	"github.com/metacubex/utls/internal/fips140tls"
-	"github.com/metacubex/utls/internal/tls13"
+	"github.com/yuedaochangmendian/utls/hpke"
+	"github.com/yuedaochangmendian/utls/internal/fips140tls"
+	"github.com/yuedaochangmendian/utls/internal/tls13"
 )
 
 type clientHandshakeState struct {

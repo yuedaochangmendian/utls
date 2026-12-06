@@ -31,8 +31,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/metacubex/utls/internal/byteorder"
-	"github.com/metacubex/utls/internal/fips140tls"
+	"github.com/yuedaochangmendian/utls/internal/byteorder"
+	"github.com/yuedaochangmendian/utls/internal/fips140tls"
 )
 
 // Note: see comment in handshake_test.go for details of how the reference

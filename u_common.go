@@ -13,7 +13,7 @@ import (
 	"hash"
 	"log"
 
-	"github.com/metacubex/utls/internal/helper"
+	"github.com/yuedaochangmendian/utls/internal/helper"
 	"golang.org/x/crypto/cryptobyte"
 )
 

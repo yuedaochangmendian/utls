@@ -9,8 +9,8 @@ package tls13
 import (
 	fips140 "hash"
 
-	"github.com/metacubex/utls/hkdf"
-	"github.com/metacubex/utls/internal/byteorder"
+	"github.com/yuedaochangmendian/utls/hkdf"
+	"github.com/yuedaochangmendian/utls/internal/byteorder"
 )
 
 // We don't set the service indicator in this package but we delegate that to

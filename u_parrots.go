@@ -19,8 +19,8 @@ import (
 	"sort"
 	"strconv"
 
-	"github.com/metacubex/utls/dicttls"
-	"github.com/metacubex/utls/mlkem"
+	"github.com/yuedaochangmendian/utls/dicttls"
+	"github.com/yuedaochangmendian/utls/mlkem"
 )
 
 var ErrUnknownClientHelloID = errors.New("tls: unknown ClientHelloID")

@@ -3,7 +3,7 @@ package tls
 import (
 	"crypto/ecdh"
 
-	"github.com/metacubex/utls/hpke"
+	"github.com/yuedaochangmendian/utls/hpke"
 )
 
 type HPKERawPublicKey = []byte

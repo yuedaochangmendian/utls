@@ -8,8 +8,8 @@ import (
 	"math/big"
 	"sync"
 
-	"github.com/metacubex/utls/dicttls"
-	"github.com/metacubex/utls/hpke"
+	"github.com/yuedaochangmendian/utls/dicttls"
+	"github.com/yuedaochangmendian/utls/hpke"
 	"golang.org/x/crypto/cryptobyte"
 )
 

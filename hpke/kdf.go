@@ -12,7 +12,7 @@ import (
 	"fmt"
 	"hash"
 
-	"github.com/metacubex/utls/hkdf"
+	"github.com/yuedaochangmendian/utls/hkdf"
 	"golang.org/x/crypto/sha3"
 )
 
