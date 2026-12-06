@@ -2,7 +2,7 @@ package cpu
 
 import _ "unsafe" // for linkname
 
-import "github.com/yuedaochangmendian/utls/internal/cpu"
+import "github.com/metacubex/utls/internal/cpu"
 
 type CacheLinePad = cpu.CacheLinePad
 

@@ -11,7 +11,7 @@ import (
 	"encoding/binary"
 	"errors"
 
-	"github.com/yuedaochangmendian/utls/mlkem"
+	"github.com/metacubex/utls/mlkem"
 	"golang.org/x/crypto/sha3"
 )
 

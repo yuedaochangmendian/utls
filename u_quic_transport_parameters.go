@@ -6,7 +6,7 @@ import (
 	"math"
 	"math/big"
 
-	"github.com/yuedaochangmendian/utls/internal/quicvarint"
+	"github.com/metacubex/utls/internal/quicvarint"
 )
 
 const (

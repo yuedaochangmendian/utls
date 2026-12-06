@@ -17,8 +17,8 @@ import (
 	"hash"
 	"time"
 
-	"github.com/yuedaochangmendian/utls/hkdf"
-	"github.com/yuedaochangmendian/utls/internal/tls13"
+	"github.com/metacubex/utls/hkdf"
+	"github.com/metacubex/utls/internal/tls13"
 )
 
 type clientHandshakeStateTLS13 struct {

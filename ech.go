@@ -10,7 +10,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/yuedaochangmendian/utls/hpke"
+	"github.com/metacubex/utls/hpke"
 	"golang.org/x/crypto/cryptobyte"
 )
 

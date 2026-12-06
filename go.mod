@@ -1,4 +1,4 @@
-module github.com/yuedaochangmendian/utls
+module github.com/metacubex/utls
 
 go 1.22.0
 

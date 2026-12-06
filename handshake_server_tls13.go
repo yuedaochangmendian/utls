@@ -20,11 +20,11 @@ import (
 
 	"golang.org/x/exp/slices"
 
-	"github.com/yuedaochangmendian/utls/hkdf"
-	"github.com/yuedaochangmendian/utls/hpke"
-	"github.com/yuedaochangmendian/utls/internal/byteorder"
-	"github.com/yuedaochangmendian/utls/internal/fips140tls"
-	"github.com/yuedaochangmendian/utls/internal/tls13"
+	"github.com/metacubex/utls/hkdf"
+	"github.com/metacubex/utls/hpke"
+	"github.com/metacubex/utls/internal/byteorder"
+	"github.com/metacubex/utls/internal/fips140tls"
+	"github.com/metacubex/utls/internal/tls13"
 )
 
 // maxClientPSKIdentities is the number of client PSK identities the server will

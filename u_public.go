@@ -11,7 +11,7 @@ import (
 	"hash"
 	"time"
 
-	"github.com/yuedaochangmendian/utls/mlkem"
+	"github.com/metacubex/utls/mlkem"
 )
 
 // ClientHandshakeState includes both TLS 1.3-only and TLS 1.2-only states,

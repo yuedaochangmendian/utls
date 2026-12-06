@@ -24,8 +24,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/yuedaochangmendian/utls/internal/ratelimit"
-	"github.com/yuedaochangmendian/utls/mlkem"
+	"github.com/metacubex/utls/internal/ratelimit"
+	"github.com/metacubex/utls/mlkem"
 
 	"github.com/cloudflare/circl/sign/mldsa/mldsa65"
 	"golang.org/x/crypto/curve25519"

@@ -12,7 +12,7 @@ import (
 	"testing"
 	"unicode"
 
-	"github.com/yuedaochangmendian/utls/internal/tls13"
+	"github.com/metacubex/utls/internal/tls13"
 )
 
 func TestACVPVectors(t *testing.T) {
